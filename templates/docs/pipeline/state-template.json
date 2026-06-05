@@ -1,0 +1,205 @@
+{
+  "pipelineId": "",
+  "module": "",
+  "tier": "Tier2",
+  "pipelineStatus": "active",
+  "createdAt": "",
+  "updatedAt": "",
+  "currentStage": "IDLE",
+  "stages": {
+    "STAGE_0_RR_GENERATE": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_1_ARR_REVIEW": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_G1_CONFIRM": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_2_DR_GENERATE": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_3_ADR_REVIEW": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_G2_CONFIRM": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_4_DEV": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_5_CR_REVIEW": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_5_CR_FIX_LOOP": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_6_TR_REVIEW": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    },
+    "STAGE_G3_CONFIRM": {
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "degradedModels": [],
+      "error": null,
+      "retryCount": 0,
+      "skipReason": null
+    }
+  },
+  "artifacts": {
+    "prd": {
+      "path": null,
+      "generatedAt": null,
+      "source": null
+    },
+    "arrRegistry": {
+      "path": null,
+      "generatedAt": null,
+      "openDefectCount": 0
+    },
+    "design": {
+      "path": null,
+      "generatedAt": null,
+      "source": null
+    },
+    "adrRegistry": {
+      "path": null,
+      "generatedAt": null,
+      "openDefectCount": 0
+    },
+    "codeDiff": {
+      "baseRef": null,
+      "files": [],
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "testCount": 0
+    },
+    "crRegistry": {
+      "path": null,
+      "generatedAt": null,
+      "roundCount": 0,
+      "openP0": 0,
+      "openP1": 0
+    },
+    "crFixPackages": [],
+    "trRegistry": {
+      "path": null,
+      "generatedAt": null,
+      "openDefectCount": 0
+    },
+    "devRouting": {
+      "detectedDomain": null,
+      "primaryModel": null,
+      "supervisorModel": "Claude",
+      "rationale": null,
+      "filesByDomain": {
+        "frontend": [],
+        "backend": []
+      },
+      "parallelMode": false,
+      "safetyOverride": false,
+      "safetyOverrideReason": null,
+      "integrationIssues": 0,
+      "integrationRetries": 0,
+      "integrationResult": null
+    }
+  },
+  "userConfirmations": {
+    "G1": {
+      "status": "pending",
+      "timestamp": null,
+      "decision": null,
+      "comment": null
+    },
+    "G2": {
+      "status": "pending",
+      "timestamp": null,
+      "decision": null,
+      "comment": null
+    },
+    "G3": {
+      "status": "pending",
+      "timestamp": null,
+      "decision": null,
+      "comment": null
+    }
+  },
+  "archivedStages": [],
+  "history": [],
+  "specDriftDetected": false,
+  "specDriftReport": null,
+  "reopenedStages": [],
+  "degradationLog": [],
+  "metrics": {
+    "totalDuration": null,
+    "stageDurations": {},
+    "modelAvailability": {
+      "Claude": 1.0,
+      "Codex": 1.0,
+      "Gemini": 1.0,
+      "OpenCode": 1.0
+    },
+    "totalRetries": 0
+  }
+}

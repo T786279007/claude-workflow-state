@@ -1,0 +1,12 @@
+{
+  "modules": {
+    "coefficient-fill-all": {
+      "lastADR": "2026-06-04",
+      "designDoc": "docs/plans/2026-06-01-coefficient-fill-all-design.md",
+      "registry": "2026-06-04-coefficient-fill-all-registry.json",
+      "openDefects": ["D-CF-001", "D-CF-002", "D-CF-003"],
+      "openRisks": ["D-CF-004", "D-CF-005", "D-CF-006", "D-CF-007"],
+      "summary": "🔴×3 🟡×4 🔵×5 ⚪×3"
+    }
+  }
+}

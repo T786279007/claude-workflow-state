@@ -1,0 +1,196 @@
+{
+  "modules": {
+    "coefficient-allocation": {
+      "lastCR": "2026-06-03",
+      "lastRound": 2,
+      "rounds": {
+        "round1": {
+          "date": "2026-06-03",
+          "type": "incremental-diff",
+          "files": [
+            "backend/src/controllers/coefficientAllocationController.ts",
+            "backend/src/controllers/centerBranchMappingController.ts",
+            "backend/src/services/redistributionService.ts",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/pages/OverviewPackageReview.tsx",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/adapters/overviewPackageReviewAdapter.ts",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/tabs/SurplusTab.tsx",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/tabs/RedistributionTab.tsx",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/pages/SurplusConfirmation.tsx",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/components/MoneySummary.tsx",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/constants.ts",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/types.ts"
+          ],
+          "openP0": ["F-CA-001"],
+          "openP1": ["F-CA-002", "F-CA-003", "F-CA-004", "F-CA-005", "F-CA-006", "F-CA-007"]
+        },
+        "round2": {
+          "date": "2026-06-03",
+          "type": "independent-deep",
+          "focusAreas": ["contract-consistency", "data-flow-integrity", "prisma-query-quality", "module-coupling"],
+          "files": [
+            "frontend/src/pages/DeptReward/CoefficientAllocation/types.ts",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/constants.ts",
+            "frontend/src/pages/DeptReward/CoefficientAllocation/hooks/useOverviewPackageReview.ts",
+            "frontend/src/services/api.ts",
+            "backend/src/controllers/coefficientAllocationController.ts",
+            "backend/src/services/coefficientAllocationService.ts",
+            "backend/src/services/surplusPoolService.ts"
+          ],
+          "openP0": [],
+          "openP1": ["F-R2-001", "F-R2-002", "F-R2-003"],
+          "openP2": ["F-R2-004", "F-R2-005", "F-R2-006", "F-R2-007", "F-R2-008"],
+          "overlapWithRound1": 0
+        }
+      },
+      "historicalDebt": []
+    },
+    "myperformance": {
+      "lastCR": "2026-06-04",
+      "files": [
+        "frontend/src/pages/DeptReward/MyPerformance/index.tsx",
+        "frontend/src/pages/DeptReward/MyPerformance/useMyPerformance.ts",
+        "frontend/src/pages/DeptReward/MyPerformance/types.ts",
+        "frontend/src/pages/Allocation/MyPerformance/index.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/EmployeePerformanceDetail.tsx"
+      ],
+      "openP0": ["F-MP-001", "F-MP-002", "F-MP-003", "F-MP-004"],
+      "openP1": ["F-MP-005", "F-MP-006", "F-MP-007", "F-MP-008"],
+      "historicalDebt": ["F-MP-009", "F-MP-010"]
+    },
+    "center-branch-mapping-overwrite": {
+      "lastCR": "2026-06-03",
+      "files": [
+        "backend/src/services/centerBranchMappingService.ts",
+        "backend/src/services/centerBranchMappingService.test.ts",
+        "frontend/src/pages/Employees/components/CenterBranchMappingPanel.tsx"
+      ],
+      "openP0": ["F-CB-001", "F-CB-002"],
+      "openP1": ["F-CB-003", "F-CB-005"],
+      "historicalDebt": []
+    },
+    "packageCheck": {
+      "lastCR": "2026-06-04",
+      "files": [
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/OverviewPackageReview.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/hooks/useOverviewPackageReview.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/adapters/overviewPackageReviewAdapter.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/components/stateMachine.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/helpers.ts",
+        "backend/src/services/coefficientAllocationService.ts",
+        "backend/src/services/branchPackageReconciliationExcelService.ts",
+        "backend/src/controllers/coefficientAllocationController.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pageConfig.ts",
+        "frontend/src/services/api.ts"
+      ],
+      "openP0": ["F-PCK-001", "F-PCK-002"],
+      "openP1": ["F-PCK-003", "F-PCK-004", "F-PCK-005", "F-PCK-006", "F-PCK-007", "F-PCK-008", "F-PCK-009", "F-PCK-010"],
+      "openP2": ["F-PCK-011", "F-PCK-012", "F-PCK-013", "F-PCK-014", "F-PCK-015", "F-PCK-016", "F-PCK-017", "F-PCK-018"],
+      "historicalDebt": []
+    },
+    "dept-reward-clear": {
+      "lastCR": "2026-06-04",
+      "files": [
+        "backend/src/services/deptRewardExcelImportService.ts",
+        "backend/src/services/deptRewardService.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/DepartmentRewardImport.tsx",
+        "backend/src/controllers/deptRewardImportController.ts"
+      ],
+      "openP0": [],
+      "openP1": ["F-DR-001", "F-DR-002", "F-DR-003", "F-DR-005"],
+      "openP2": ["F-DR-004", "F-DR-006", "F-DR-007", "F-DR-008", "F-DR-009"],
+      "historicalDebt": []
+    },
+    "coefficient-allocation-v2": {
+      "lastCR": "2026-06-04",
+      "files": [
+        "backend/src/services/coefficientAllocationService.ts",
+        "backend/src/services/specialRewardImportSyncService.ts",
+        "backend/src/services/personnelUpdateService.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/SummaryDashboard.tsx",
+        "frontend/src/pages/Employees/hooks/usePersonnelUpdate.ts",
+        "frontend/src/pages/Employees/types.ts"
+      ],
+      "openP0": ["F-CA-001"],
+      "openP1": ["F-CA-002", "F-CA-003", "F-CA-004", "F-CA-005", "F-CA-006", "F-CA-007"],
+      "openP2": ["F-CA-008", "F-CA-009", "F-CA-010", "F-CA-011", "F-CA-012", "F-CA-013", "F-CA-014", "F-CA-015", "F-CA-016"],
+      "historicalDebt": [],
+      "note": "Codex仍在运行中，结果待追加"
+    },
+    "coefficientAllocation-session-fix": {
+      "lastCR": "2026-06-05",
+      "round": "R1",
+      "type": "incremental-diff",
+      "reviewerModels": ["Claude", "Gemini", "OpenCode"],
+      "codexExcluded": true,
+      "files": [
+        "frontend/src/pages/DeptReward/CoefficientAllocation/index.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/index.test.tsx",
+        "backend/src/services/coefficientAllocationService.ts",
+        "backend/src/services/coefficientAllocationService.test.ts"
+      ],
+      "openP0": [],
+      "openP1": ["F-CA-001", "F-CA-002", "F-CA-003", "F-CA-004"],
+      "openP2": ["F-CA-005", "F-CA-006", "F-CA-007", "F-CA-008", "F-CA-009", "F-CA-010"],
+      "historicalDebt": []
+    },
+    "selfAllocationManualEntry": {
+      "lastCR": "2026-06-05",
+      "round": "R1",
+      "type": "new-feature",
+      "reviewerModels": ["Claude", "Codex", "Gemini"],
+      "openCodeNote": "输出格式不兼容，未纳入交叉验证",
+      "files": [
+        "frontend/src/pages/DeptReward/CoefficientAllocation/hooks/useSelfAllocationDraft.ts",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/components/SelfAllocationManualEntry.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/SelfAllocation.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/SelfAllocation.test.tsx"
+      ],
+      "openP1": ["F-SA-001", "F-SA-002", "F-SA-003", "F-SA-004", "F-SA-005"],
+      "openP2": ["F-SA-006", "F-SA-007", "F-SA-008", "F-SA-009", "F-SA-010"],
+      "openP0": []
+    },
+    "employees-master-data": {
+      "lastCR": "2026-06-05",
+      "round": "R1",
+      "type": "full-module",
+      "reviewerModels": ["Claude", "Codex", "Gemini", "OpenCode"],
+      "files": [
+        "backend/src/services/employeeGovernanceService.ts",
+        "backend/src/services/personnelUpdateService.ts",
+        "backend/src/services/employeeImportDiffService.ts",
+        "backend/src/services/employeeWorkbenchService.ts",
+        "backend/src/utils/employeeValidation.ts",
+        "backend/src/controllers/employeeGovernanceController.ts",
+        "frontend/src/pages/Employees/index.tsx",
+        "frontend/src/pages/Employees/hooks/useEmployeeWorkbenchPage.ts",
+        "frontend/src/pages/Employees/hooks/usePersonnelUpdate.ts",
+        "frontend/src/pages/Employees/components/EmployeeGovernancePanel.tsx",
+        "frontend/src/pages/Employees/components/PersonnelImportTab.tsx",
+        "frontend/src/pages/Employees/components/PersonnelUpdateConfirmModal.tsx",
+        "frontend/src/pages/Employees/components/EmployeeWorkbenchModals.tsx",
+        "frontend/src/pages/Employees/types.ts"
+      ],
+      "openP0": ["F-MD-001", "F-MD-002", "F-MD-003", "F-MD-004", "F-MD-005", "F-MD-006", "F-MD-007"],
+      "openP1": ["F-MD-008", "F-MD-009", "F-MD-010", "F-MD-011", "F-MD-012", "F-MD-013", "F-MD-014", "F-MD-015", "F-MD-016", "F-MD-017", "F-MD-018", "F-MD-019"],
+      "openP2": ["F-MD-020", "F-MD-021", "F-MD-022", "F-MD-023", "F-MD-024", "F-MD-025", "F-MD-026", "F-MD-027", "F-MD-028", "F-MD-029", "F-MD-030", "F-MD-031", "F-MD-032", "F-MD-033"],
+      "historicalDebt": ["F-PU-010"]
+    },
+    "dept-reward-import": {
+      "lastCR": "2026-06-04",
+      "files": [
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pages/DepartmentRewardImport.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/index.tsx",
+        "frontend/src/pages/DeptReward/CoefficientAllocation/pageConfig.ts",
+        "backend/src/controllers/deptRewardImportController.ts",
+        "backend/src/services/deptRewardExcelImportService.ts",
+        "backend/src/services/deptRewardService.ts",
+        "backend/src/routes/index.ts",
+        "backend/prisma/schema.prisma"
+      ],
+      "openP0": ["F-DI-01", "F-DI-02", "F-DI-03"],
+      "openP1": ["F-DI-04", "F-DI-05", "F-DI-06", "F-DI-07", "F-DI-08"],
+      "openP2": ["F-DI-09", "F-DI-10", "F-DI-11", "F-DI-12", "F-DI-13"],
+      "historicalDebt": ["F-DI-10"]
+    }
+  }
+}
