@@ -3,7 +3,7 @@
 # Installs global hooks that track workflow/pipeline state across all projects.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/txs/claude-workflow-state/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/T786279007/claude-workflow-state/main/install.sh | bash
 #   # or locally:
 #   bash install.sh
 #

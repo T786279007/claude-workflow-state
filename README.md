@@ -53,12 +53,12 @@
 ## 快速安装
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/txs/claude-workflow-state/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/T786279007/claude-workflow-state/main/install.sh | bash
 ```
 
 或本地安装：
 ```bash
-git clone https://github.com/txs/claude-workflow-state.git
+git clone https://github.com/T786279007/claude-workflow-state.git
 cd claude-workflow-state
 bash install.sh
 ```
